@@ -18,3 +18,4 @@ The handler under the hood is an interface containing a single method, not a BiC
 
 web7 will always require at least 2 threads - main thread assigning requests to handler threads and at least 1 handler thread. You can change amount of handler threads using one of WebServer's constructors. if you use ``new WebServer(8080, 3)`` instead of ``new WebServer(8080)`` only 3 handler threads will be spawned.
 
+If you have any ideas for questions that can be added here, you can DM me on Discord.
