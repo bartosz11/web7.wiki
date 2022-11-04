@@ -1,3 +1,4 @@
+# Introduction
 ## What is web7?
 
 web7 is a small Java library for building small web applications built on top of Java's ServerSocket class. The main goal during its development is to have zero dependencies and full Java 7 compatibility (Android API 21 too).
