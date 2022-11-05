@@ -55,6 +55,6 @@ This method adds a request filter running after handling each request with a han
 as "before" parameter.
 
 ---
-### WebServer.addBeforeRequestFilterAfter(RequestFilter filter, RequestFilter after) 
+### WebServer.addAfterRequestFilterAfter(RequestFilter filter, RequestFilter after) 
 
 This method adds a request filter running after handling each request with a handler after specified filter. It'll run later than filter given as "after" parameter.
