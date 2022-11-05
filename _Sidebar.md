@@ -11,3 +11,4 @@
 ## Docs 
 
 - [[WebServer class]] <br>
+- [[Request filtering (middlewares)]] <br>
