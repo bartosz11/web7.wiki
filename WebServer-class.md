@@ -26,3 +26,7 @@ Note that the routes need to be identical. So, if you declared a route as "/user
 ## 404 and 405 handlers
 
 You can set custom handlers if path wasn't found, or client used wrong request method with ``setRouteNotFoundHandler()`` and ``setMethodNotAllowedHandler()`` methods. They expect WebEndpointHandler, so you get Request and Response object you can work with. Note that if route wasn't found, ``request.getEndpointData()`` will return null. If you want to check what client tried to request, use ``request.getPath()``.
+
+## Stopping web server
+
+You can stop the web server using the ``stop()`` method. Note that you can't start a web server again if it was shut down.
