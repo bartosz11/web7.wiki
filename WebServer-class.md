@@ -15,7 +15,7 @@ WebServer class has methods that allow you to define routes for all HTTP methods
 
 ## Removing routes
 
-You can remove routes at runtime with unmap() method. The following code will create a route that gets unmapped after one use:
+You can remove routes at runtime with unmap() method. The following code creates a route that gets unmapped after one use:
 ```java
   webServer.post("/unmapme", (request, response) -> {
     webServer.unmap("/unmapme");
