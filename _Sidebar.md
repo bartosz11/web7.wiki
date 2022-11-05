@@ -7,3 +7,7 @@
 ## Setup
 
 - [[Project setup|Project-setup]] <br>
+
+## Docs 
+
+- [[WebServer class]] <br>
