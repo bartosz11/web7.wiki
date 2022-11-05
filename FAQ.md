@@ -1,3 +1,5 @@
+# FAQ
+
 ## Why is it called web7?
 
 Because it is a library for creating web apps (mostly APIs) meant to be compatible with Java 7.
