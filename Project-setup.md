@@ -86,4 +86,4 @@
 4. Refresh Gradle / Maven settings in your IDE.
 5. Create src/main/java directory if your IDE didn't do that already.
 6. Create a package and main class. Make sure the path matches what you've declared in build.gradle or pom.xml.
-7. Continue with Getting started.
+7. Continue with [[Getting started]].
