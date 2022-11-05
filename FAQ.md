@@ -22,4 +22,8 @@ web7 will always require at least 2 threads - main thread assigning requests to 
 
 Even though this is very easy to implement, it isn't a planned feature and probably won't be added anytime soon. If you don't like it, you can use nginx or any other proxy software to hide it.
 
+## Am I limited to Java 7 features? Do I need to use Java 7?
+
+You should use Java 8 or above if you can. You shouldn't be limited to Java 7 features; lambda expressions work fine with handlers and filters. If you want to use some List or HashMap web7 provides with a getter, streams should work with them if you're using Java 8 or above.
+
 If you have any ideas for questions that can be added here, you can DM me on Discord.
