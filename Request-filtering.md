@@ -1,6 +1,6 @@
 # Request filtering (middlewares)
 
-Request filters (also known as middlewares in other frameworks) are functions that can run before and after processing each request. You can create request filters by implementing RequestFilter interface. WebServer class has 6 functions that allow adding them. [I made a flowchart showing when filters run.](https://raw.githubusercontent.com/bartosz11/web7/master/img/request-flowchart.svg) Here's a dummy filter we'll be referring to on this page.
+Request filters (also known as middlewares in other frameworks) are functions that can run before and after processing each request. You can create request filters by implementing RequestFilter interface. [[WebServer class]] has 6 functions that allow adding them. [I made a flowchart showing when filters run.](https://raw.githubusercontent.com/bartosz11/web7/master/img/request-flowchart.svg) Here's a dummy filter we'll be referring to on this page.
 
 ```java
 public class MyRequestFilter implements RequestFilter {
