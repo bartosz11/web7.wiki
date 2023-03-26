@@ -37,7 +37,7 @@
 
   ### Gradle
 
-  1. Add JitPack to your Gradle repositories:
+  2. Add JitPack to your Gradle repositories:
 
   ```groovy
     repositories { 
