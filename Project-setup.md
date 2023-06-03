@@ -1,5 +1,5 @@
 # Project setup
-[![](https://jitpack.io/v/bartosz11/web7.svg)](https://jitpack.io/#bartosz11/web7) 
+[![](/api/badge/latest/releases/one/bartosz/web7?color=40c14a&name=web7%20version)](https://repo.bartosz.one/#/releases/one/bartosz/web7) 
 
 1. Set up a Gradle / Maven project with your IDE of choice. I recommend using Gradle and IntellIJ IDEA.
 
@@ -8,15 +8,14 @@
 
   ### Maven 
 
-  2. Add JitPack to your Maven repositories:
+  2. Add my repo to your Maven repositories:
    
   ```xml
-  <repositories>
-		<repository>
-		  <id>jitpack.io</id>
-		  <url>https://jitpack.io</url>
-		</repository>
-	</repositories>
+    <repository>
+      <id>bartoszs-repo-releases</id>
+      <name>bartosz's repo</name>
+      <url>https://repo.bartosz.one/releases</url>
+    </repository>
   ```
 
   3. Add web7 to your Maven dependencies: (Remember to replace VERSION with actual version you can see at the top of this page!) 
@@ -24,10 +23,10 @@
   ```xml
     <dependencies>
       <dependency>
-	      <groupId>com.github.bartosz11</groupId>
-    	  <artifactId>web7</artifactId>
-    	  <version>VERSION</version>
-	    </dependency>
+        <groupId>one.bartosz</groupId>
+    	<artifactId>web7</artifactId>
+    	<version>VERSION</version>
+      </dependency>
     </dependencies>
   ```
 </details>
@@ -40,8 +39,8 @@
   2. Add JitPack to your Gradle repositories:
 
   ```groovy
-    repositories { 
-        maven { url 'https://jitpack.io' }
+    maven {
+      url "https://repo.bartosz.one/releases"
     }
   ```
 
@@ -49,7 +48,7 @@
     
   ```groovy
     dependencies { 
-        implementation 'com.github.bartosz11:web7:VERSION'
+        implementation 'one.bartosz:web7:VERSION'
     }
   ```
 
@@ -67,12 +66,14 @@
     repositories {
         //Maven central isn't required by web7 but it's used by lots of packages you'll probably use sooner or later
         mavenCentral()
-        maven { url 'https://jitpack.io' }
+        maven {
+          url "https://repo.bartosz.one/releases"
+        }
     }
 
     dependencies {
         //Remember to replace VERSION with actual version you can see at the top of this page!
-        implementation 'com.github.bartosz11:web7:VERSION'
+        implementation 'one.bartosz:web7:VERSION'
     }
 
     sourceCompatibility = targetCompatibility = 1.8
