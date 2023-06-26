@@ -30,6 +30,8 @@ You should use Java 8 or above if you can. You shouldn't be limited to Java 7 fe
 
 ## Why am I getting "Index 0 out of bounds for length 0" when sending a request using Postman?
 
+Update: I managed to get it fixed. This section will remain here for "reference". <br>
 For some reason Postman opens 2 connections to the socket server: one before the request and one with the actual HTTP request. The first connection doesn't contain anything, so nothing can be read and parsed, the second one gets parsed as usual and user's request filters and handlers get invoked, so you can work on it. I don't think there's a setting in Postman that allows you to stop it from doing that. You can completely ignore the stack trace. (as long it doesn't appear in production with a different client?)
+
 
 If you have any ideas for questions that can be added here, you can DM me on Discord.
