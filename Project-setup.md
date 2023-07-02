@@ -1,5 +1,5 @@
 # Project setup
-[![](/api/badge/latest/releases/one/bartosz/web7?color=40c14a&name=web7%20version)](https://repo.bartosz.one/#/releases/one/bartosz/web7) 
+[![](https://repo.bartosz.one/api/badge/latest/releases/one/bartosz/web7?color=40c14a&name=web7%20version)](https://repo.bartosz.one/#/releases/one/bartosz/web7) 
 
 1. Set up a Gradle / Maven project with your IDE of choice. I recommend using Gradle and IntellIJ IDEA.
 
