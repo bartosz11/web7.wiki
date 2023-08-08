@@ -7,6 +7,8 @@ web7 is a small Java library for building small web applications built on top of
 ## Example
 
 ```java
+import one.bartosz.web7.WebServer;
+
 public class ExampleApp {
 
     public static void main(String[] args) {
